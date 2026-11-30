@@ -16,7 +16,7 @@
     "db:migrate": "knex migrate:latest",
     "db:rollback": "knex migrate:rollback",
     "db:seed": "yarn db:migrate && knex seed:run",
-    "debug": "nodemon --inspect=0.0.0.0:9229 src",
+    "debug": "node --watch --watch-preserve-output --inspect=0.0.0.0:9229 src",
     "env": "export $(cat .env)",
     "generate-rules": "node src/scripts/generateRules.mjs",
     "import-arpa-dump": "node src/scripts/import_arpa_reporter_dump.js",
@@ -26,8 +26,8 @@
     "parse-output-templates": "node src/scripts/parseOutputTemplates.mjs",
     "pre-commit": "yarn lint",
     "send-debug-email": "node src/scripts/sendDebugEmail.js",
-    "serve": "nodemon src",
-    "start:dev": "nodemon src",
+    "serve": "node --watch --watch-preserve-output src",
+    "start:dev": "node --watch --watch-preserve-output src",
     "start": "node src",
     "test:agencyimport": "NODE_ENV=test SUPPRESS_EMAIL=true mocha --exit --bail --require __tests__/api/fixtures.js __tests__/db/agencyImporter._test_.js",
     "test:apis": "NODE_ENV=test SUPPRESS_EMAIL=true mocha --exit --bail --require __tests__/api/fixtures.js __tests__/api/*.test.js",
@@ -39,7 +39,7 @@
     "test:userimport": "NODE_ENV=test SUPPRESS_EMAIL=true mocha --exit --bail --require __tests__/api/fixtures.js __tests__/db/userImporter._test_.js",
     "test": "yarn test:apis && yarn test:arpa && yarn test:db && yarn test:userimport && yarn test:agencyimport && yarn test:email && yarn test:lib && yarn test:scripts",
     "start:arpa-audit-worker": "node src/scripts/arpaAuditReport.js",
-    "debug:arpa-audit-worker": "nodemon --inspect=0.0.0.0:9229 src/scripts/arpaAuditReport.js"
+    "debug:arpa-audit-worker": "node --watch --watch-preserve-output --inspect=0.0.0.0:9229 src/scripts/arpaAuditReport.js"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1181.0",
@@ -108,7 +108,6 @@
     "mkdirp": "^1.0.4",
     "mocha": "^11.7.6",
     "node-fetch": "^2.6.1",
-    "nodemon": "^3.1.14",
     "nyc": "^15.1.0",
     "openapi-types": "^12.0.2",
     "pino-pretty": "^11.3.0",
