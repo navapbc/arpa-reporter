@@ -1856,7 +1856,7 @@
     magic-string-ast "^1.0.2"
     unplugin-utils "^0.3.0"
 
-"@vue/compat@^3.5.45":
+"@vue/compat@^3.5.46":
   version "3.5.46"
   resolved "https://registry.yarnpkg.com/@vue/compat/-/compat-3.5.46.tgz#794ec783c9aca136a3bb455ec52cf9f870128ed5"
   integrity sha512-sCsCcLZ97I452fUy2uTg4EyY3pXjkdbx61Wy7FjZ5JSKPG69HIxARpGEXfyS1VrMQJmv+uCSb5GCMsCagtV7Og==
@@ -1885,7 +1885,7 @@
     "@vue/compiler-core" "3.5.46"
     "@vue/shared" "3.5.46"
 
-"@vue/compiler-sfc@3.5.46", "@vue/compiler-sfc@^3.5.22", "@vue/compiler-sfc@^3.5.45":
+"@vue/compiler-sfc@3.5.46", "@vue/compiler-sfc@^3.5.22", "@vue/compiler-sfc@^3.5.46":
   version "3.5.46"
   resolved "https://registry.yarnpkg.com/@vue/compiler-sfc/-/compiler-sfc-3.5.46.tgz#c87c467b67d26f5dd333dc7db38f0edd70313463"
   integrity sha512-hjUvMxGh+QIgegwksfp6BRBYleE/a8veZHvTR6sa+o+bM4HU+WnrUZlhN0X+pDcsl8Lhwmbu72xPvLMk3XUwog==
@@ -1982,7 +1982,7 @@
   resolved "https://registry.yarnpkg.com/@vue/shared/-/shared-3.5.46.tgz#9b96550648bbfe370b79d8d1a9b8a0624cd1f3a0"
   integrity sha512-P1WePbdzHrcIciWtmY2Im9EFhdakd3rZxYqvalOa3SfoxtF35Q8Uhmj1tKn6bWP4utcOpN8ao6BoJUItq0Uf+g==
 
-"@vue/test-utils@^2.4.1", "@vue/test-utils@^2.5.1":
+"@vue/test-utils@^2.4.1", "@vue/test-utils@^2.6.0":
   version "2.6.0"
   resolved "https://registry.yarnpkg.com/@vue/test-utils/-/test-utils-2.6.0.tgz#6b3c520d6896d927539bc2372bf1883c92e32b08"
   integrity sha512-kTB6s2p34cA/xXSpt17G0enU9A3F3pdm+o5GZgE3WGXXXpXJ5SVBsRhgCJNCc+ekGAzY0T7Hjyo5yEfwencBlg==
@@ -8622,7 +8622,7 @@ vue-multiselect@^3.5.0:
   resolved "https://registry.yarnpkg.com/vue-multiselect/-/vue-multiselect-3.5.0.tgz#83efef15b1db9e7f6d492309d8bcb71a23c46d1d"
   integrity sha512-i758SEqWFcFshL1eAg0F3EFeFQ1mOCmh2mgnGCZv1XpHFVIAv8fxo8bQQ4ZnMoaPhMp8KI1A6gPBVHh3YzRg/Q==
 
-vue-router@^5.5.0:
+vue-router@^5.6.0:
   version "5.6.0"
   resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.6.0.tgz#3c61f6ab6b6193b01220180fef7841040a141498"
   integrity sha512-hOoP9WhMwSI7mJrXMw82OYiKxFsUv4EXjSD6p9Hti81uRtSxgOousPOqnCvEbFfUHtW5XOQl49Tl6mzrvbsHaw==
@@ -8649,7 +8649,7 @@ vue-select@^3.20.4:
   resolved "https://registry.yarnpkg.com/vue-select/-/vue-select-3.20.4.tgz#cf1fee2e0dfad3b692b23895acf959b9971770de"
   integrity sha512-pXIsDUnBR1075qHNEM7mKgX7YnHI3MfCO+7VmXSA1Hywplpqi52jOa0j6EHWQU6MnaW/mBZPuaQtgp3yvks2Kw==
 
-vue@^3.4.15, vue@^3.5.45:
+vue@^3.4.15, vue@^3.5.46:
   version "3.5.46"
   resolved "https://registry.yarnpkg.com/vue/-/vue-3.5.46.tgz#98965097ad440bb48f5f0dcae61e4e60329f40d5"
   integrity sha512-0kW5CgfjMPBqmH158049SaE1muufp+K/ZyrwvSEwrwYky6QB7zL2y8kXfruneKb9O12eh0xAJL6CVSpzb9o0Kg==
