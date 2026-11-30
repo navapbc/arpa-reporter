@@ -1,4 +1,4 @@
-FROM node:22.21.0-alpine AS app_base
+FROM node:24.22.3-alpine AS app_base
 
 # Define build argument defaults
 ARG GIT_COMMIT=""

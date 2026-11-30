@@ -5,7 +5,7 @@
   "main": "index.js",
   "license": "MIT",
   "engines": {
-    "node": ">=22.21.0",
+    "node": ">=24.22.3",
     "yarn": ">=1.22.4",
     "npm": "please-use-yarn"
   },
@@ -15,12 +15,12 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.1",
-    "@eslint/compat": "^1",
-    "@eslint/eslintrc": "^3",
-    "@eslint/js": "^10",
+    "@eslint/compat": "^2.1.1",
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^10.0.1",
     "commitlint": "^21.2.1",
     "cypress": "15.18.1",
-    "eslint": "^10.6.0",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.32.0",
     "globals": "^16"

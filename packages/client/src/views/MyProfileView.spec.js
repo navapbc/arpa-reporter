@@ -6,6 +6,12 @@ import { createStore } from 'vuex';
 import MyProfileView from '@/views/MyProfileView.vue';
 import { shareTerminologyEnabled, followNotesEnabled } from '@/helpers/featureFlags';
 
+vi.mock('@/helpers/featureFlags', async (importOriginal) => ({
+  ...await importOriginal(),
+  shareTerminologyEnabled: vi.fn(),
+  followNotesEnabled: vi.fn(),
+}));
+
 describe('MyProfileView.vue', () => {
   const store = createStore({
     getters: {
@@ -20,12 +26,6 @@ describe('MyProfileView.vue', () => {
       }),
     },
   });
-
-  vi.mock('@/helpers/featureFlags', async (importOriginal) => ({
-    ...await importOriginal(),
-    shareTerminologyEnabled: vi.fn(),
-    followNotesEnabled: vi.fn(),
-  }));
 
   describe('when share terminology flag is off', () => {
     beforeEach(() => {

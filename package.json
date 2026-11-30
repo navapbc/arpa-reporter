@@ -8,7 +8,7 @@
     "packages/*"
   ],
   "engines": {
-    "node": "22.21.0",
+    "node": "24.22.3",
     "yarn": ">=1.22.4",
     "npm": "please-use-yarn"
   },
@@ -43,7 +43,9 @@
   "dependencies": {},
   "resolutions": {
     "serialize-javascript": "^7.0.0",
-    "diff": "^9.0.0"
+    "diff": "^9.0.0",
+    "**/editorconfig/minimatch": "~11.0.5",
+    "**/js-beautify/glob": "^14.0.7"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.1",

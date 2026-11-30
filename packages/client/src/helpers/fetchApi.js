@@ -1,9 +1,10 @@
-import urlJoin from 'url-join';
 import _ from 'lodash';
 
 export function apiURL(endpointPath) {
   const baseURL = (window.APP_CONFIG || {}).apiURLForGOST || '/';
-  return urlJoin(baseURL, endpointPath);
+  const base = baseURL.replace(/\/+$/, '');
+  if (!endpointPath) return base;
+  return `${base}/${endpointPath.replace(/^\/+/, '')}`;
 }
 
 function getDefaultHeaders() {
