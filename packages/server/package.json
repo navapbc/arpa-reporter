@@ -42,11 +42,11 @@
     "debug:arpa-audit-worker": "nodemon --inspect=0.0.0.0:9229 src/scripts/arpaAuditReport.js"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.312.0",
-    "@aws-sdk/client-ses": "^3.312.0",
-    "@aws-sdk/client-sqs": "^3.345.0",
-    "@aws-sdk/rds-signer": "^3.315.0",
-    "@aws-sdk/s3-request-presigner": "^3.312.0",
+    "@aws-sdk/client-s3": "^3.1181.0",
+    "@aws-sdk/client-ses": "^3.1181.0",
+    "@aws-sdk/client-sqs": "^3.1181.0",
+    "@aws-sdk/rds-signer": "^3.1181.0",
+    "@aws-sdk/s3-request-presigner": "^3.1181.0",
     "adm-zip": "0.5.9",
     "async-batch": "1.1.2",
     "body-parser": "^1.20.0",
